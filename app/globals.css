@@ -171,3 +171,9 @@ body.hero-in-view .floating-cta { visibility:hidden; opacity:0; }
 .contact-section :focus-visible,.editorial-pause :focus-visible { outline-color:#f8f3ec; }
 
 .site-header:not(.is-scrolled) :focus-visible { outline-color:#fffaf4; }
+
+/* nav-contraste: CTA do nav preenchido e links com contraste sobre foto clara (sem sombra/faixa no nav) */
+@media(min-width:901px) {
+  .site-header:not(.is-scrolled) .header-cta { color:#20101f; background:#f3e3d3; border-color:#f3e3d3; }
+  .site-header:not(.is-scrolled) .desktop-nav a { text-shadow:0 1px 10px rgba(0,0,0,.55),0 0 2px rgba(0,0,0,.35); }
+}
